@@ -1,0 +1,140 @@
+✅ Conocimientos que deberías tener como Desarrollador Java Senior (8 años)
+🔷 1. Dominio sólido del lenguaje Java
+
+Java 8 en adelante (Streams, Lambdas, Optional, Functional Interfaces)
+
+Conocimiento de cambios en Java 11, 17, 21 (LTS)
+
+Programación orientada a objetos avanzada
+
+Concurrencia y multithreading (Executors, CompletableFuture, locks)
+
+Buenas prácticas: SOLID, Clean Code, DRY, KISS
+
+🔷 2. Frameworks y librerías estándar
+✔ Spring Framework (indispensable)
+
+Spring Boot
+
+Spring Data JPA
+
+Spring MVC / WebFlux
+
+Spring Security (OAuth2, JWT)
+
+Spring Cloud (opcional pero muy valorado)
+
+✔ Hibernate / JPA
+
+Mapeo avanzado
+
+Optimización de queries (lazy/eager, N+1 problem)
+
+Caching de segundo nivel
+
+🔷 3. Arquitectura y patrones
+
+Microservicios
+
+Arquitectura hexagonal / limpia
+
+DDD (Domain-Driven Design) — deseable
+
+Event-driven architecture (Kafka, RabbitMQ)
+
+API REST (y opcional GraphQL)
+
+🔷 4. Bases de datos
+SQL (imprescindible):
+
+PostgreSQL, MySQL, SQL Server u Oracle
+
+Optimización de queries
+
+Índices, transacciones, ACID
+
+NoSQL:
+
+MongoDB
+
+Redis (caching)
+
+ElasticSearch (full text search)
+
+🔷 5. DevOps / Infraestructura
+
+Docker
+
+Kubernetes (k8s)
+
+CI/CD: Jenkins, GitHub Actions, GitLab CI, CircleCI
+
+Observabilidad:
+
+Prometheus
+
+Grafana
+
+ELK
+
+Cloud (al menos uno):
+
+AWS (preferido)
+
+o Azure / GCP
+
+Terraform (deseable)
+
+🔷 6. Testing
+
+Unit testing: JUnit 5, Mockito
+
+Integration testing: Testcontainers, Spring Test
+
+Contract testing: Pact
+
+Performance testing (deseable): JMeter, Gatling
+
+🔷 7. Herramientas de desarrollo
+
+Git (flujo GitFlow o trunk-based)
+
+Maven o Gradle
+
+SonarQube (code quality)
+
+Lombok
+
+Swagger / OpenAPI
+
+🔷 8. Habilidades blandas necesarias en un Senior
+
+Capacidad de mentorizar a desarrolladores junior/mid
+
+Participar en decisiones de arquitectura
+
+Resolver problemas complejos bajo autonomía
+
+Buen manejo del debugging
+
+Diseño de soluciones escalables
+
+Comunicación clara con negocio y equipo
+
+Revisión profunda de código (code reviews)
+
+🔥 Tecnologías recomendadas para seguir creciendo
+
+Si quieres avanzar hacia un perfil más arquitecto/tech lead:
+
+Quarkus o Micronaut (nuevas alternativas a Spring)
+
+Reactive programming (Reactor, RxJava)
+
+Kafka avanzado (streams, ksqlDB)
+
+Serverless (AWS Lambda)
+
+CI/CD avanzado con GitOps (ArgoCD, Flux)
+
+Seguridad empresarial (Keycloak, OAuth2 avanzado)

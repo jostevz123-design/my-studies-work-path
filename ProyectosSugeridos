@@ -1,0 +1,210 @@
+🚀 1. Java Core + Concurrencia
+🧩 Proyecto: Motor de procesamiento de tareas en paralelo
+
+Un sistema que recibe trabajos (por ejemplo, imágenes a procesar) y los ejecuta en pool de threads.
+
+Practicas:
+
+Executors, CompletableFuture, ScheduledExecutorService
+
+Manejo de concurrencia, deadlocks, semáforos
+
+Streams y lambdas
+
+Diseño orientado a objetos (OOP)
+
+Extensión opcional: crear un dashboard en consola con el estado de las tareas.
+
+🚀 2. Spring Boot + REST + Validaciones
+🧩 Proyecto: API REST de gestión de usuarios y roles
+
+API CRUD con validaciones, DTOs, manejo de errores y logs.
+
+Practicas:
+
+Spring Boot
+
+Spring MVC
+
+Bean Validation
+
+Manejo de excepciones globales (ControllerAdvice)
+
+Swagger/OpenAPI
+
+Logs estructurados con Logback/SLF4J
+
+🚀 3. Spring Data JPA + SQL
+🧩 Proyecto: Sistema de reservas (hoteles, salas o vuelos)
+
+Permite crear reservas, usuarios, disponibilidad, cancelaciones.
+
+Practicas:
+
+Hibernate/JPA
+
+Relaciones complejas (OneToMany, ManyToMany)
+
+Lazy/Eager loading y solución del problema N+1
+
+Optimización de queries (JPQL, Criteria)
+
+PostgreSQL o MySQL en Docker
+
+🚀 4. Spring Security + OAuth2 + JWT
+🧩 Proyecto: Servicio de autenticación y autorización
+
+Un sistema que emite tokens JWT y protege endpoints de otros microservicios.
+
+Practicas:
+
+Spring Security avanzado
+
+OAuth2 / JWT
+
+Autenticación y autorización por roles
+
+Integración con Keycloak (opcional)
+
+🚀 5. Microservicios + Spring Cloud
+🧩 Proyecto: Sistema de pedidos + inventario + pagos
+
+Tres microservicios independientes que se comunican entre sí.
+
+Practicas:
+
+Comunicación via REST
+
+Config Server
+
+Service Discovery (Eureka o Consul)
+
+Circuit Breakers (Resilience4j)
+
+API Gateway
+
+🚀 6. Mensajería (Kafka / RabbitMQ)
+🧩 Proyecto: Procesamiento de eventos de compras
+
+Microservicio que publica eventos de "compra realizada" y otro que los consume para actualizar inventario o enviar notificaciones.
+
+Practicas:
+
+Kafka: producers/consumers
+
+Event-driven architecture
+
+Kafka Streams o KTables (opcional)
+
+Idempotencia y reintentos
+
+🚀 7. NoSQL (MongoDB / Redis)
+🧩 Proyecto: Sistema de caching + búsqueda de productos
+
+API de productos con:
+
+Búsqueda rápida con Redis Cache
+
+Persistencia de productos en MongoDB
+
+Practicas:
+
+Redis como caché distribuida
+
+Documentos MongoDB
+
+TTL, invalidación de caché
+
+Patrón Cache-Aside
+
+🚀 8. CQRS + Event Sourcing (nivel avanzado)
+🧩 Proyecto: Gestor de cuentas bancarias con historial de eventos
+
+Puedes almacenar eventos como:
+
+“Cuenta creada”
+
+“Depósito realizado”
+
+“Retiro realizado”
+
+Practicas:
+
+CQRS
+
+Event Sourcing
+
+Proyecciones
+
+Kafka/Mongo/Elastic como store
+
+🚀 9. Testing Unitario + Integración
+🧩 Proyecto: API de clientes con test de integración completos
+
+Crea una API simple, pero con una batería de tests robusta.
+
+Practicas:
+
+JUnit 5 + Mockito + Assertions
+
+Testcontainers con PostgreSQL
+
+Tests de controlador con MockMvc
+
+Tests de repositorio con base real
+
+🚀 10. Kubernetes + Docker + CI/CD
+🧩 Proyecto: Pipeline completo de CI/CD para un microservicio
+
+Sube un microservicio ficticio a k8s local con minikube.
+
+Practicas:
+
+Dockerfile multi-stage
+
+K8s: Deployments, Services, ConfigMaps
+
+Helm charts (opcional)
+
+Pipeline en GitHub Actions o GitLab CI
+
+🚀 11. Observabilidad (Logs, Metrics, Tracing)
+🧩 Proyecto: Microservicio con observabilidad completa
+
+Monitoriza un servicio en tiempo real.
+
+Practicas:
+
+Prometheus (métricas)
+
+Grafana (dashboards)
+
+Zipkin o Jaeger (tracing distribuido)
+
+Logs estructurados con ELK
+
+🚀 12. Arquitectura Hexagonal + DDD
+🧩 Proyecto: Sistema de gestión de pedidos adaptado a hexagonal
+
+Implementa casos de uso, con adapters REST y repositorios JPA.
+
+Practicas:
+
+Separación de dominio / aplicación / infraestructura
+
+Agregados, entidades, value objects
+
+Ports & Adapters
+
+🚀 13. Quarkus o Micronaut (para ampliar tu stack)
+🧩 Proyecto: API ultrarrápida de productos
+
+Comparar rendimiento con Spring Boot.
+
+Practicas:
+
+Quarkus dev mode
+
+Native images con GraalVM
+
+Configuración reactiva

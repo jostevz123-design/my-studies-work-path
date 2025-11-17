@@ -1,0 +1,259 @@
+🧭 Roadmap de Estudio – 8 semanas intensivas (adaptable)
+
+Cada semana incluye lo que debes aprender, practicar y un mini-proyecto.
+
+📌 SEMANA 1 – Java Avanzado + Fundamentos esenciales
+🎯 A dominar:
+
+
+   
+
+Colecciones internas del JDK (cómo funcionan realmente HashMap, ConcurrentHashMap, CopyOnWriteArrayList)
+
+Concurrencia: ExecutorService, CompletableFuture, locks
+
+Streams, lambda, Optional
+
+Memoria en Java: stack vs heap, GC, tipos de GC
+
+Excepciones y manejo avanzado
+
+🔥 Mini-proyecto:
+
+✔ Motor de procesamiento concurrente con CompletableFuture
+✔ Implementar un “rate limiter” con semáforos
+
+🔍 Preguntas típicas de entrevista:
+
+¿Cómo funciona el HashMap internamente?
+
+¿Cuál es la diferencia entre synchronized y ReentrantLock?
+
+¿Qué es un memory leak en Java?
+
+¿Cuándo usarías un CompletableFuture?
+
+📌 SEMANA 2 – Spring Boot + REST + Arquitectura básica
+🎯 A dominar:
+
+Ciclo de vida de Spring Boot
+
+Dependency Injection interna
+
+RestControllers, DTOs, validaciones
+
+Error handling global
+
+OpenAPI, Lombok
+
+Perfiles y configuración
+
+🔥 Mini-proyecto:
+
+✔ API REST de usuarios con validación, logs, DTOs, pruebas simples
+
+🔍 Preguntas típicas:
+
+Explica cómo funciona la inyección de dependencias en Spring
+
+¿Qué diferencia hay entre @Component, @Service, @Repository?
+
+¿Cómo manejarías errores globalmente?
+
+📌 SEMANA 3 – JPA + SQL avanzado
+🎯 A dominar:
+
+Relaciones (1-1, 1-N, N-N)
+
+Lazy vs Eager (y problemas reales)
+
+N+1 problem y cómo evitarlo
+
+JPQL, Criteria, consultas nativas
+
+Índices, transacciones, locking
+
+🔥 Mini-proyecto:
+
+✔ Sistema de reservas con consultas optimizadas y logs de Hibernate
+
+🔍 Preguntas típicas:
+
+¿Qué es el problema N+1?
+
+¿Qué es una transacción ACID?
+
+¿Cómo funciona el dirty checking en Hibernate?
+
+📌 SEMANA 4 – Spring Security + JWT + OAuth2
+🎯 A dominar:
+
+Filtros de Spring Security
+
+Autenticación vs autorización
+
+JWT completo
+
+OAuth2, Roles, Claims
+
+Seguridad de APIs distribuidas
+
+🔥 Mini-proyecto:
+
+✔ Implementar un Authentication Server con JWT + roles
+
+🔍 Preguntas típicas:
+
+¿Qué diferencia hay entre autenticación y autorización?
+
+¿Qué problemas de seguridad resuelve OAuth2?
+
+¿Cómo protegerías un endpoint crítico?
+
+📌 SEMANA 5 – Microservicios + Arquitectura + Comunicaciones
+🎯 A dominar:
+
+Principios de microservicios (Bounded Context, independencia)
+
+Spring Cloud (Config Server, Eureka)
+
+API Gateway (Spring Cloud Gateway)
+
+Circuit Breakers (Resilience4j)
+
+Integración con otros servicios
+
+🔥 Mini-proyecto:
+
+✔ Sistema de pedidos e inventario con fallback y discovery
+
+🔍 Preguntas típicas:
+
+¿Qué es el Circuit Breaker Pattern?
+
+¿Qué es un Service Registry?
+
+¿REST vs gRPC en microservicios?
+
+📌 SEMANA 6 – Mensajería: Kafka / RabbitMQ
+🎯 A dominar:
+
+Fundamentos de Kafka: partitions, offset, consumer groups
+
+Exactly-once / At-least-once
+
+Kafka Streams (opcional)
+
+Patrón Event-driven
+
+🔥 Mini-proyecto:
+
+✔ Publicar eventos de compras y consumirlos para actualizar inventario
+
+🔍 Preguntas típicas:
+
+¿Cómo garantiza Kafka la tolerancia a fallos?
+
+¿Qué diferencias hay entre un topic y una queue?
+
+¿Qué significa at-least-once?
+
+📌 SEMANA 7 – Testing + Calidad del código
+🎯 A dominar:
+
+JUnit 5, Mockito
+
+Testcontainers
+
+Pruebas de controlador con MockMvc
+
+Pruebas de integración reales
+
+SonarQube (clean code)
+
+🔥 Mini-proyecto:
+
+✔ Cobertura completa de una API (repositorio + service + controller)
+
+🔍 Preguntas típicas:
+
+¿Qué diferencia hay entre test unitario y de integración?
+
+¿Cómo mockearías una llamada a una API externa?
+
+📌 SEMANA 8 – Cloud + Docker + Kubernetes + CI/CD
+🎯 A dominar:
+
+Docker avanzado (multi-stage)
+
+Kubernetes: deployments, services, configmaps
+
+Básicos de AWS (S3 + ECS o Lambda)
+
+Pipelines GitHub Actions / GitLab CI
+
+🔥 Mini-proyecto:
+
+✔ Deploy de un microservicio a k8s local con CI/CD automatizado
+
+🔍 Preguntas típicas:
+
+¿Qué es un deployment en Kubernetes?
+
+¿Qué ventaja tiene Docker multi-stage?
+
+🧩 Bonus: Arquitectura + DDD + Sistemas distribuidos
+
+Estas preguntas eliminan a muchos candidatos senior:
+
+¿Qué es un Bounded Context?
+
+¿Cómo diseñarías un sistema que debe soportar millones de usuarios?
+
+¿Cómo garantizar consistencia eventual?
+
+CAP theorem
+
+CQRS y Event Sourcing (cuándo sí, cuándo no)
+
+Puedo prepararte guías de estudio específicas para estas si lo deseas.
+
+📘 Checklist de entrevistas Java Senior
+
+Si puedes responder bien a esto, puedes pasar la mayoría de entrevistas de Europa y LATAM:
+
+🔸 Java Avanzado
+
+✔ Cómo funciona el GC
+✔ HashMap internals
+✔ Concurrencia (CompletableFuture, Executor)
+
+🔸 Spring Boot
+
+✔ Ciclo de vida
+✔ Configuración
+✔ Filtros, interceptors
+
+🔸 Bases de datos
+
+✔ N+1
+✔ Transacciones
+✔ Índices y locking
+
+🔸 Microservicios
+
+✔ Circuit Breaker
+✔ Patrones de resiliencia
+✔ Event-driven
+
+🔸 Seguridad
+
+✔ JWT
+✔ OAuth2
+✔ Roles y permisos
+
+🔸 Cloud / DevOps
+
+✔ Docker
+✔ CI/CD
+✔ Kubernetes basics
